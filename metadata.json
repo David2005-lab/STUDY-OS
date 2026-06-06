@@ -1,0 +1,6 @@
+{
+  "name": "Study OS",
+  "description": "Personal Academic Operating System for Students with offline planners, local study document engines, SRS flashcards, and Pomodoro focus tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
